@@ -9,8 +9,8 @@ Registration is NOT required to use PixelFlux. All features are available to you
 However, there are some key benefits of creating an account...
 1. It is quick and easy and Free
 2. Once you have signed up you just need to validate your email by clicking the link.
-3. Logged in users can save their work on the PixelFlux server.
-(NOTE: You can still save in your local browser without an account but there is normally a small 5MB limit on these entries meaning you may only be able to save 3 or 4 before it runs out of space)
+3. Logged in users cannot yet save their work on the PixelFlux server.
+(NOTE: You can still save in your local browser but there is normally a small 5MB limit on these entries meaning you may only be able to save 3 or 4 before it runs out of space.  Saving to your local HDD is recommended)
 4. Logged in users can make comments on the site documentation and join in the conversation on how to make PixelFlux better.
 
 ## Creating a New Sprite
