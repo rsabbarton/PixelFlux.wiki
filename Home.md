@@ -1,6 +1,7 @@
 # PixelFlux Documentation
 
 [Getting Started](./Getting-Started)
+[PixelFlux Versions](./PixelFlux-Versions)
 
 ## PixelFlux
 
