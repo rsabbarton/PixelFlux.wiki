@@ -1,6 +1,22 @@
 PixelFlux is currently under development. Stuff is getting broken, fixed, adjusted and fixed again every day. However, Once we hit our milestone 1.0.0 release (somewhere off in the distance) there will be tighter control and less faffing around.
 
-# Version 0.1.3 - ALPHA - CURRENT - 17-JUL-2022
+## Version 0.2.0 - BETA - 28-JUL-2022
+
+### New Features and Enhancements
+ - [Export and Import Palettes](https://github.com/rsabbarton/PixelFlux/issues/19)
+ - [No middle click on MacOS 😱](https://github.com/rsabbarton/PixelFlux/issues/18)
+ - [Create Palette from Frame](https://github.com/rsabbarton/PixelFlux/issues/17)
+ - [Clear Palette and Delete Colour Functions](https://github.com/rsabbarton/PixelFlux/issues/16)
+ - [Added selection of default palettes to get started](https://github.com/rsabbarton/PixelFlux/issues/11)
+ - [Tile Preview](https://github.com/rsabbarton/PixelFlux/issues/8)
+ - [Background Colour Selection](https://github.com/rsabbarton/PixelFlux/issues/6)
+ - [Export .pixel and PNG files](https://github.com/rsabbarton/PixelFlux/issues/3)
+
+### Bug Fixes
+ - [Sprite naming not invoked on download or export](https://github.com/rsabbarton/PixelFlux/issues/2)
+ - [Resizing windows exhibits odd behaviour](https://github.com/rsabbarton/PixelFlux/issues/1)
+
+## Version 0.1.3 - ALPHA - 17-JUL-2022
 
 PixelFlux has finally released (or escaped) and is now being tracked in Google Analytics as well as having the full sitemap pushed to Google for searching.
 
