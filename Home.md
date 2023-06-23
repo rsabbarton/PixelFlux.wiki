@@ -5,7 +5,7 @@
 
 ## PixelFlux
 
-PixelFlux is a Pixel Art browser application for generating game and site resources. Design, create, animate and export your creations. PixelFlux is Free.
+PixelFlux is a Pixel Art browser application for generating game and site resources. Design, create, animate and export your creations. PixelFlux is Free.  Now, get more from PixelFlux with your Google Account.  Sign in for free and save and share your creations with other PixelFlux members.
 
 Get Started now
 
