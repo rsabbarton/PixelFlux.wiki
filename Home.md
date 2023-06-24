@@ -1,7 +1,10 @@
 # PixelFlux Documentation
 
  - [Getting Started](./Getting-Started)
- - [PixelFlux Versions](./PixelFlux-Versions)
+ - [Drawing Tools](./PixelFlux-Drawing-Tools)
+ - [Menu Bar](./PixelFlux-Menu-Bar)
+ - [Windows](./PixelFlux-Windows)
+ - [Versions and Release Notes](./Version-and-Release-Notes)
 
 ## PixelFlux
 
