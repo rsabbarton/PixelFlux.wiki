@@ -1,0 +1,1 @@
+The PixelFlux Menu Bar is your core navigator of features and options within the App.
