@@ -3,18 +3,43 @@ The PixelFlux Menu Bar is your core navigator of features and options within the
 # File
 
 ## New
+* ### New Brush - 6x6
+* ### New Brush - 9x9
+* ### New Sprite - 16x16 (favicon)
+* ### New Sprite - 32x32
+* ### New Sprite - 48x48
+* ### New Sprite - 64x64
+* ### New Sprite - 100x100
+There are a number of options here for different sizes.  Custom sizes are in the works but not yet available.  All sizes have the same functionality and format.
+
 ## Open
+Open a sprite from your local browser store or from the PixelFlux server if you are logged in.
+
 ## Open .Pixel File
+This allows you to open a previously downloaded .pixel file from your local disk.
+
 ## Save in Browser (local)
+This saves the sprite in your local browser storage.  This space is limited and this is recommended for sprites you are currently working on.
+
 ## Download .png file (current frame)
+This converts the current visible frame to a .png file (with transparency) and downloads it to your local disk.
+
 ## Download .pixel file (all frames)
+Download a .pixel file that contains all frames of animation and preserves layers for all frames. Load it again with "Open .pixel File" above.
+
 ## Download Sprite Sheet .png (all frames)
+This downloads a horizontal sprite sheet of the current sprite.  This contains a rendering of each frame in sequence and then joins them together into a single image that is **_size x frameCount_** wide and **_size_** hight.
 
 # Edit
 ## Undo (Ctrl+z)
 ## Redo (Alt+r)
+The undo and redo count has no limit but is not preserved in saved sprites.  After loading a saved sprite the undo/redo memory is cleared.
+
 ## Select All
+Some drawing tools require or respond to the currently selected region of the sprite.  Select All will highlight the entire sprite.
+
 ## Select None
+Removes the selection without changing the image.
 
 # Layers
 ## Add Layer to Current Frame
