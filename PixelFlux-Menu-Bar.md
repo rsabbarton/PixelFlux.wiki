@@ -51,8 +51,21 @@ Link available to show each individual window.  This is used to restore them if 
 * Show Debug Info
 * Show All Windows
 ## Arrange Windows
+All windows within PixelFlux can be moved by dragging the title-bar as you would in your favourite OS.
+### Arrange Windows - Classic
+This is the default window arrangement in PixelFlux
+### Arrange Windows - Wide
+A wider arrangement of windows.
+### Arrange Windows - Tile Creator
+Another arrangement designed for users wanting to create tiled images.
+### Save Window Arrangement
+Don't like our built in arrangement of the windows?  Simply move stuff to your liking and then use this option to save the window positions and sizes for a later time.
+### Restore Window Arrangement
+Restore a previously saved window arrangement.
 ## Toggle Tile Preview
+The Tile Preview option determines whether the preview of your image is displayed once in the centre of your preview window or repeated to cover the preview space.
 ## Set Background Colour (Current Primary Colour)
+If you need to work to a specific style or them you can set a background colour for the editor and preview windows.  This does not affect your sprite or exports but can help when previewing your work in a specific setting.
 
 # Colours
 ## Load Default Palette
