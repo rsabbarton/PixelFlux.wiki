@@ -38,6 +38,18 @@ The PixelFlux Menu Bar is your core navigator of features and options within the
 # View
 ## Set Icon Size
 ## Show
+Link available to show each individual window.  This is used to restore them if they are closed by clicking the X in the corner or by using one of the preset window arrangements.
+* Show Workspace
+* Show Toolbar
+* Show Preview
+* Show Animation Preview
+* Show Animation Tools
+* Show Animation Frames
+* Show Tool Options
+* Show Colour Pallet
+* Show Layers
+* Show Debug Info
+* Show All Windows
 ## Arrange Windows
 ## Toggle Tile Preview
 ## Set Background Colour (Current Primary Colour)
