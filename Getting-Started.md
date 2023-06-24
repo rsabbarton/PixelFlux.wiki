@@ -8,20 +8,17 @@ Registration is NOT required to use PixelFlux. All features are available to you
 
 However, there are some key benefits of creating an account...
 1. It is quick and easy and Free
-2. Once you have signed up you just need to validate your email by clicking the link.
-3. Logged in users cannot yet save their work on the PixelFlux server.
+2. Click the "Login With Google" button in the top right and you are done.
+3. Logged in users can save their work on the PixelFlux server.
 (NOTE: You can still save in your local browser but there is normally a small 5MB limit on these entries meaning you may only be able to save 3 or 4 before it runs out of space.  Saving to your local HDD is recommended)
-4. Logged in users can make comments on the site documentation and join in the conversation on how to make PixelFlux better.
 
 ## Creating a New Sprite
 
-You will be presented with the default blank 32x32 sprite canvas. Click on the pencil icon and you can draw right away. If you want a different size just click on File | New and select the size you want. (Custom sizes are not yet implemented but watch out for new features)
+You will be presented with the default blank 32x32 sprite canvas. Click on the pencil icon and you can draw right away. If you want a different size just click on File | New and select the size you want. 
 
 ## Saving Your Work
 
 Click File | Save in Browser and then enter a name for your sprite. Your sprite will be saved in your browser local storage and you can access again any time.  Alternatively, you can click File | Download .pixel file and save the file to your local HDD.
-
-Saving online on our servers is not currently available but will be implemented in a future release.
 
 ## Loading a Saved Sprite
 
