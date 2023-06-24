@@ -1,7 +1,5 @@
 # Getting Started with PixelFlux
 
-## Registration
-
 Registration is NOT required to use PixelFlux. All features are available to you and you can get started right away by clicking the "Start Drawing" link at the top of the page.
 
 [Start Drawing](https://pixelflux.me/app)
