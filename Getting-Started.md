@@ -1,10 +1,9 @@
-# Getting Started with PixelFlux
 
-Registration is NOT required to use PixelFlux. All features are available to you and you can get started right away by clicking the "Start Drawing" link at the top of the page.
+Signing in using your Google Account is NOT required to use PixelFlux. All features are available to you and you can get started right away!
 
 [Start Drawing](https://pixelflux.me/app)
 
-However, there are some key benefits of creating an account...
+However, there are some key benefits of signing in...
 1. It is quick and easy and Free
 2. Click the "Login With Google" button in the top right and you are done.
 3. Logged in users can save their work on the PixelFlux server.
