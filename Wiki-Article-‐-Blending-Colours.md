@@ -1,4 +1,4 @@
-#### Easy as R,G,B?
+## Easy as R,G,B?
 
 As part of the new PixelBrush implementation I have been working on a better way to blend colours together in order to ensure that they appear correct in the sprite.  This isn't as easy as it sounds.  I have done some experimentation however and found a great way of explaining why you can't just mixy-matchy with the R,G,B numbers.
 
