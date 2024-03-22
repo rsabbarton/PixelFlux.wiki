@@ -10,7 +10,7 @@ Get Started now
 
 ![PixelFlux Screenshot](https://images.ctfassets.net/9smwd7qs44mw/4UCKlidPJkmEDGWbaoNkHv/1eaffae5e712412b0a5198fa857d1fa9/Screenshot_2022-03-27_153153.png)
 
-[Open the App](https://pixelflux.me/app)
+[Open the App](https://rsabbarton.github.io/PixelFlux/)
 
 PixelFlux is a pixel-art sprite editor. It has been designed specifically for creating pixel-art for games and apps. It seems like all fully featured editors are either pay-for or add supported and, if you have used any of them then you will understand the frustration.
 
